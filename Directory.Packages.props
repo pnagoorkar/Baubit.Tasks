@@ -14,7 +14,7 @@
   <!-- Define package versions only when parent doesn't exist (standalone builds) -->
   <ItemGroup Condition="'$(ParentPackagesPropsPath)' == ''">
     <!-- Production Dependencies -->
-    <PackageVersion Include="Baubit.Traceability" Version="2025.48.1" />
+    <PackageVersion Include="Baubit.Traceability" Version="2026.53.1" />
     
     <!-- Test Dependencies -->
     <PackageVersion Include="coverlet.collector" Version="6.0.2" />

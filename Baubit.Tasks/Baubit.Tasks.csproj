@@ -17,8 +17,8 @@
     <SignAssembly>$(SignAssembly)</SignAssembly>
     <AssemblyOriginatorKeyFile>$(KeyFilePath)</AssemblyOriginatorKeyFile>
     <EmitCompilerGeneratedFiles>false</EmitCompilerGeneratedFiles>
-    <Description>Task utilities featuring TimedCancellationTokenSource for automatic timeout-based cancellation and Task extension methods with FluentResults integration for improved error handling and cancellation token management.</Description>
-    <PackageTags>task;cancellation;timeout;fluentresults;async;cancellationtoken;taskcompletionsource;utilities;baubit</PackageTags>
+    <Description>Task utilities featuring TimedCancellationTokenSource for automatic timeout-based cancellation and Task extension methods with Baubit.Traceability integration for improved error handling and cancellation token management.</Description>
+    <PackageTags>task;cancellation;timeout;async;cancellationtoken;taskcompletionsource;utilities;baubit</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>

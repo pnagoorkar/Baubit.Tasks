@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)<br/>
 [![Known Vulnerabilities](https://snyk.io/test/github/pnagoorkar/Baubit.Tasks/badge.svg)](https://snyk.io/test/github/pnagoorkar/Baubit.Tasks)
 
-Task utilities with FluentResults integration.
+Task utilities with Baubit.Traceability integration.
 
 ## Install
 
